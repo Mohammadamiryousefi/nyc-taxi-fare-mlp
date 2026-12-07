@@ -1,0 +1,15 @@
+# Datasets & heavy artifacts
+data/
+Data/
+*.zip
+*.csv
+*.npz
+*.keras
+*.joblib
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
